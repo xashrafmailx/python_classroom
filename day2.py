@@ -1,3 +1,6 @@
-weight in kg
-height in meters
-bmi = weight / (height ** 2)
+Rama_height = 1.3
+Raja_height = 1.7
+if Rama_height > Raja_height:
+    print('Rama is taller')
+else:
+    print('Raja is taller')
